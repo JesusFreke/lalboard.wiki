@@ -1,0 +1,37 @@
+
+##### BOM
+
+These are all the non-3D printed parts that need to be sourced:
+
+* 100x 1/16" N42 cube magnets - [kjmagnetics](https://www.kjmagnetics.com/proddetail.asp?prod=B111)
+* 88x 1/8" x 1/8" x 1/16" N48 magnets - [totalelement](https://totalelement.com/products/1-8-x-1-8-x-1-16-inch-neodymium-rare-earth-block-magnets-n48-250-pack)
+* 50x "IR928-6C-F" IR LEDs - [digikey](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/IR928-6C-F/1080-1091-ND/2675582)
+* 50x "PT908-7B-F" IR phototransistor - [digikey](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/PT908-7B-F/1080-1163-ND/2675654)
+* 2x Teensy 2.0 - [digikey](https://www.digikey.com/product-detail/en/adafruit-industries-llc/199/1528-1993-ND/6827126)
+* 2x 40-pin cut-to-size female headers for teensy 2.0 socket - [digikey](https://www.digikey.com/product-detail/en/chip-quik-inc/HDR100IMP40F-G-V-TH/HDR100IMP40F-G-V-TH-ND/5978200)
+* 2x TLC59211IN LED sink drivers - [digikey](https://www.digikey.com/products/en?keywords=296-25403-5-ND)
+* (optional) 2x 20-pin IC socket for sink driver - [digikey](https://www.digikey.com/product-detail/en/on-shore-technology-inc/ED20DT/ED3054-5-ND/4147598) 
+* 22x 7-pin JST ZH male connector - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/B7B-ZR(LF)(SN)/455-1662-ND/926569)
+* 12x 2k 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT2K00/RMCF1206JT2K00CT-ND/1942790)
+* 50x 150ohm 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT150R/RMCF1206JT150RCT-ND/1942769)
+
+Cables:
+
+Recommended. The softer silicone wire is much more flexible, which makes it a lot easier to route in the confined space between the keys and the central board. But it's a **pain** crimping all those pins. It took a while to get the hang of it, and even then, I still spent over 20 minutes per 7-wire cable. I haven't been able to find a source of pre-made cable assemblies using silicone wire.
+* 22x 7-pin JST ZH female connector - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/ZHR-7/455-1200-ND/608641)
+* 148x JST ZH crimp pins - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/SZH-003T-P0.5/455-1281-1-ND/608806)
+* ~50ft of 28ga silicon wire - [amazon](https://www.amazon.com/gp/product/B01M2D5ZDH/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)
+* Crimper - [amazon](https://www.amazon.com/gp/product/B078WPT5M1/ref=oh_aui_search_asin_title?ie=UTF8&psc=1)
+
+OR
+
+* 22x 7-pin JST ZH female connector - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/ZHR-7/455-1200-ND/608641)
+* 70x 6" pre-crimped wires (with stiffer PVC insulation...) - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/ASZHSZH28K152/455-3079-ND/6009455)
+* 4x 12" pre-crimped wires (with stiffer PVC insulation...) - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/ASZHSZH28K305/455-3080-ND/6009456) 
+
+OR
+
+* 10x 150mm 7-pin JST ZH cable assembly (with stiffer PVC insulation...) - [amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B07KLZBD8Q/ref=sr_1_1_sspa?keywords=jst+zh+7-pin&qid=1549852654&s=gateway&sr=8-1-spons&psc=1)
+* 1x 300mm 7-pin JST ZH cable assembly - ???
+
+
