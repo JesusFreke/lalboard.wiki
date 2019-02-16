@@ -16,7 +16,7 @@ These are all the non-3D printed parts that need to be sourced:
 * 50x 150ohm 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT150R/RMCF1206JT150RCT-ND/1942769)
 * A couple of feet of 2" adhesive backed copper tape - [amazon](https://www.amazon.com/gp/product/B07D57JRP8)
 * Some normal adhesive backed vinyl, like what is normally used with a vinyl cutter. A single 12"x12" sheet should be sufficient.
-* Some 2" clear packing tape, to be used as transfer tape. Some HP-260 tape worked well for me
+* Some 2" clear packing tape, to be used as transfer tape. Some HP-260 tape worked well for me -
 [amazon](https://www.amazon.com/Duck-HP260-Performance-Packaging-Clear/dp/B014APO768)
 * Some superglue or other adhesive of your choice, for gluing magnets in place.
 
@@ -43,10 +43,10 @@ OR
 #### Recommended tools
 These are the tools I use and recommend, but, as always, there are many ways to skin a keyboard :)
 
-* Fine beading awl [amazon](https://www.amazon.com/gp/product/B00W8H8NKM). Useful for enlarging holes in the printed PCB bases, and for poking through and making holes in the copper once applied to the printed PCB base.
-* Craft knife. I love my [ergo kiwi](https://ergokiwi.com), but ye olde xacto knife should be sufficent: [amazon](https://www.amazon.com/X-ACTO-2-Knife-Safety-Cap/dp/B000V1QV7O). But seriously, get an ergo kiwi. You won't regret it :)
+* Fine beading awl - [amazon](https://www.amazon.com/gp/product/B00W8H8NKM). Useful for enlarging holes in the printed PCB bases, and for poking through and making holes in the copper once applied to the printed PCB base.
+* Craft knife. I love my [ergo kiwi](https://ergokiwi.com), but ye olde xacto knife should be sufficent - [amazon](https://www.amazon.com/X-ACTO-2-Knife-Safety-Cap/dp/B000V1QV7O). But seriously, get an ergo kiwi. You won't regret it :)
 * Soldering iron of your choice
-* Flush cutters [amazon](https://www.amazon.com/dp/B076M3ZHBV)
-* Tweezers [amazon](https://www.amazon.com/gp/product/B000EMYJ88)
-* Needlenose pliers. I found these in particular to be very useful when inserting magnets [amazon](https://www.amazon.com/gp/product/B000FOJLEM/).
-* Parallel jaw pliers. somewhat optional, but also useful when inserting magnets. [amazon](https://www.amazon.com/gp/product/B00XU21QT4)
+* Flush cutters - [amazon](https://www.amazon.com/dp/B076M3ZHBV)
+* Tweezers - [amazon](https://www.amazon.com/gp/product/B000EMYJ88)
+* Needlenose pliers. I found these in particular to be very useful when inserting magnets - [amazon](https://www.amazon.com/gp/product/B000FOJLEM/)
+* Parallel jaw pliers. somewhat optional, but also useful when inserting magnets - [amazon](https://www.amazon.com/gp/product/B00XU21QT4)
