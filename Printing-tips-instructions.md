@@ -8,20 +8,21 @@ However, PLA does not work well for the 3d printed "PCBs", since PLA has such a 
 
 ### Clusters
 
-The clusters should be printed at a fairly fine layer height, mostly due to the threaded sections that the ball-socket cap screws onto. I recommend .1mm.
+The clusters should be printed in the opaque PLA at a fairly fine layer height, mostly due to the threaded sections that the ball-socket cap screws onto. I recommend .1mm.
 
 If you run into issues with the corners raising up during the print, try changing the infill angle to 0 or 90 degrees, instead of the 45 degree default. I had some issues with this even with the PLA strangely. But with the infill being parallel to the sides, it spreads the "pull" due to shrinkage across the edges better, and doesn't have that concentration of stress at the 2 opposite corners that are in line with the 45 degree infill.
 
 ### Keys
-Most of the keys are relatively easy to print, and don't need any special consideration. One exception is the center "down" key, which should be printed with a fine layer height. Again, I recommend .1mm. This is so that the shaft is as smooth as possible, to reduce the friction between the post and its hole in the cluster, and to help prevent it from binding and getting stuck down.
+
+The keys should be printed in the opaque PLA, and generally don't need any special consideration to print. One exception is the center "down" key, which should be printed with a fine layer height (.1mm). This is so that the shaft is as smooth as possible, to reduce the friction between the shaft and its hole in the cluster, and to help prevent it from binding and getting stuck down.
 
 Also note that all of the thumb keys except the "down" key need to be printed with supports enabled.
 
 ### Ball-head screws
-These are probably the trickiest to print, due to the tall and narrow geometry, with very little surface area on the bed. They should be printed with the PC-max filament at .1 layer height with 100% infill and a raft. I also tweaked the default pcmax profile a bit - I enabled the cooling fan at 20% and reduced the heat bed temp to 100, since my bed wasn't able to reliably get up to the 115 of the default print profile.
 
-That neck area between the threads and the ball head is where these tend to break, so I also tweak the printing parameters in that area as well, although this is probably optional :). In slic3r I 
-Optionally, I also tweak the printing parameters for the "neck" between the threads and the ball, and up up into the bottom of the ball a little. I make the external perimeter nice and thick (.8mm extrusion width), for extra strength and layer adhesion. I use a concentric infill for this area. Or you can just crank up the number of perimeters.
+These are the trickiest to print, due to the tall and narrow geometry, with very little surface area on the bed. They should be printed with the PC-max filament at .1 layer height with 100% infill and a raft. I also tweaked the default pcmax profile a bit - I enabled the cooling fan at 20% and reduced the heat bed temp to 100, since my bed wasn't able to reliably get up to the 115 of the default print profile.
+
+That neck area between the threads and the ball head is where these tend to break, so I also tweak the printing parameters in that area as well, although this is probably optional :). I make the external perimeter nice and thick (.8mm extrusion width), for extra strength and layer adhesion. I also use a concentric infill for this area. Or you can just crank up the number of perimeters. The idea being that a circle of infill should be stronger than some straight lines or whatever.
 
 If you run into problems with the screws detaching from the raft, or with the raft detaching from the bed during the print, I recommend changing the extrusion width for the first layer of either or both to .8mm. This ensures a nice "squished" first layer, with the highest chance of staying adhered.
 
@@ -32,6 +33,7 @@ These aren't too bad to print. Since they're both threaded, you need to print at
 These should be printed in PC-Max, with 0 or 90 degree infill to reduce the chance of corners pulling up. I also print the first layer with .8mm extrusion width, to help ensure good adhesion.
 
 ### Handrests
+
 The handrests should be printed with supports enabled, but only the front edge of the opening in the middle needs to be supported, the rest of that void can be bridged over, so you can enable the "don't support bridges" option if it isn't already enabled.
 
 If you want a fairly smooth surface, I recommend .1mm, but they're perfectly fine even at .35mm. If you use .1mm layer height, I recommend bumping up the "combine infill every" setting to 3, which helps keep the print time in check. This allows the perimeters to be printed at .1mm, while using .3mm for the majority of the infill.
