@@ -27,7 +27,7 @@ That neck area between the threads and the ball head is where these tend to brea
 If you run into problems with the screws detaching from the raft, or with the raft detaching from the bed during the print, I recommend changing the extrusion width for the first layer of either or both to .8mm. This ensures a nice "squished" first layer, with the highest chance of staying adhered.
 
 # Ball socket caps and screw bases
-These aren't too bad to print. Since they're both threaded, you need to print at a fine layer height - the usual .1mm is perfect.
+These aren't too bad to print. Since they're both threaded, you need to print at a fine layer height - the usual .1mm is perfect. The filament choice here isn't important, I just used the same PLA as I did for the clusters and keys.
 
 ### PCBs
 These should be printed in PC-Max, with 0 or 90 degree infill to reduce the chance of corners pulling up. I also print the first layer with .8mm extrusion width, to help ensure good adhesion.
@@ -37,6 +37,8 @@ These should be printed in PC-Max, with 0 or 90 degree infill to reduce the chan
 The handrests should be printed with supports enabled, but only the front edge of the opening in the middle needs to be supported, the rest of that void can be bridged over, so you can enable the "don't support bridges" option if it isn't already enabled.
 
 If you want a fairly smooth surface, I recommend .1mm, but they're perfectly fine even at .35mm. If you use .1mm layer height, I recommend bumping up the "combine infill every" setting to 3, which helps keep the print time in check. This allows the perimeters to be printed at .1mm, while using .3mm for the majority of the infill.
+
+The material isn't terribly important. I used a copper colored PETG filament that looks similar, but somewhat better than the copper-filled PLA, if less opaque :)
 
 ### Printed part BOM
 
@@ -66,7 +68,7 @@ If you want a fairly smooth surface, I recommend .1mm, but they're perfectly fin
 * 1x right_handrest.stl
 
 #### Standoffs
-You can mix and match the heights to find the perfect height/angle for your hand, so it's good to print a surplus of the various sizes, so you have enough to experiment with. Here are some recommended print counts, based on how I have mine set up, with some extra of each.
+You can mix and match the heights to find the perfect height/angle for your hand, so it's good to print a surplus of the various sizes to have enough to experiment with. Here are some recommended print counts, based on how I have mine set up, with some extra of each.
 
 * 30x ballscrew_cap.stl
 * 30x ballscrew_base_tall.stl
