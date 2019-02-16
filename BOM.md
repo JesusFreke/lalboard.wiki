@@ -44,7 +44,7 @@ OR
 These are the tools I use and recommend, but, as always, there are many ways to skin a keyboard :)
 
 * Fine beading awl [amazon](https://www.amazon.com/gp/product/B00W8H8NKM). Useful for enlarging holes in the printed PCB bases, and for poking through and making holes in the copper once applied to the printed PCB base.
-* Craft knife. I love my [ergo kiwi](ergokiwi.com), but ye olde xacto knife should be sufficent [amazon](https://www.amazon.com/X-ACTO-2-Knife-Safety-Cap/dp/B000V1QV7O)
+* Craft knife. I love my [ergo kiwi](https://ergokiwi.com), but ye olde xacto knife should be sufficent: [amazon](https://www.amazon.com/X-ACTO-2-Knife-Safety-Cap/dp/B000V1QV7O). But seriously, get an ergo kiwi. You won't regret it :)
 * Soldering iron of your choice
 * Flush cutters [amazon](https://www.amazon.com/dp/B076M3ZHBV)
 * Tweezers [amazon](https://www.amazon.com/gp/product/B000EMYJ88)
