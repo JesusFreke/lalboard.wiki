@@ -1,5 +1,5 @@
 
-##### BOM
+### BOM
 
 These are all the non-3D printed parts that need to be sourced:
 
@@ -14,8 +14,12 @@ These are all the non-3D printed parts that need to be sourced:
 * 22x 7-pin JST ZH male connector - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/B7B-ZR(LF)(SN)/455-1662-ND/926569)
 * 12x 2k 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT2K00/RMCF1206JT2K00CT-ND/1942790)
 * 50x 150ohm 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT150R/RMCF1206JT150RCT-ND/1942769)
+* A couple of feet of 2" adhesive backed copper tape - [amazon](https://www.amazon.com/gp/product/B07D57JRP8)
+* Some normal adhesive backed vinyl, like what is normally used with a vinyl cutter. A single 12"x12" sheet should be sufficient.
+* Some 2" clear packing tape, to be used as transfer tape. Some HP-260 tape worked well for me
+[amazon](https://www.amazon.com/Duck-HP260-Performance-Packaging-Clear/dp/B014APO768)
 
-Cables:
+#### Cables
 
 Recommended. The softer silicone wire is much more flexible, which makes it a lot easier to route in the confined space between the keys and the central board. But it's a **pain** crimping all those pins. It took a while to get the hang of it, and even then, I still spent over 20 minutes per 7-wire cable. I haven't been able to find a source of pre-made cable assemblies using silicone wire.
 * 22x 7-pin JST ZH female connector - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/ZHR-7/455-1200-ND/608641)
@@ -34,4 +38,11 @@ OR
 * 10x 150mm 7-pin JST ZH cable assembly (with stiffer PVC insulation...) - [amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B07KLZBD8Q/ref=sr_1_1_sspa?keywords=jst+zh+7-pin&qid=1549852654&s=gateway&sr=8-1-spons&psc=1)
 * 1x 300mm 7-pin JST ZH cable assembly - ???
 
+
+#### Recommended tools
+* Fine beading awl [amazon](https://www.amazon.com/gp/product/B00W8H8NKM). Useful for enlarging holes in the printed PCB bases, and for poking through and making holes in the copper once applied to the printed PCB base.
+* Craft knife. I love my [ergo kiwi](ergokiwi.com), but ye olde xacto knife should be sufficent [amazon](https://www.amazon.com/X-ACTO-2-Knife-Safety-Cap/dp/B000V1QV7O)
+* Soldering iron of your choice
+* Flush cutters [amazon](https://www.amazon.com/dp/B076M3ZHBV)
+* Tweezers
 
