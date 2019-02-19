@@ -26,7 +26,7 @@ That neck area between the threads and the ball head is where these tend to brea
 
 If you run into problems with the screws detaching from the raft, or with the raft detaching from the bed during the print, I recommend changing the extrusion width for the first layer of either or both to .8mm. This ensures a nice "squished" first layer, with the highest chance of staying adhered.
 
-# Ball socket caps and screw bases
+### Ball socket caps and screw bases
 These aren't too bad to print. Since they're both threaded, you need to print at a fine layer height - the usual .1mm is perfect. The filament choice here isn't important, I just used the same PLA as I did for the clusters and keys.
 
 ### PCBs
