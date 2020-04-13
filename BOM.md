@@ -37,7 +37,7 @@ OR
 OR
 
 * 10x 150mm 7-pin JST ZH-compatible cable assembly (with stiffer PVC insulation...) - [amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B07KLZBD8Q/ref=sr_1_1_sspa?keywords=jst+zh+7-pin&qid=1549852654&s=gateway&sr=8-1-spons&psc=1) or [digikey](https://www.digikey.in/product-detail/en/jst-sales-america-inc/A07ZR07ZR28H152B/455-4253-ND/6708558)
-* 1x 300mm 7-pin JST ZH-compatible cable assembly (with reversed wiring) - https://www.digikey.in/product-detail/en/jst-sales-america-inc/A07ZR07ZR28H305A/455-4254-ND/6708542
+* 1x 300mm 7-pin JST ZH-compatible cable assembly (with reversed wiring) - [digikey](https://www.digikey.in/product-detail/en/jst-sales-america-inc/A07ZR07ZR28H305A/455-4254-ND/6708542)
 
 
 #### Recommended tools
