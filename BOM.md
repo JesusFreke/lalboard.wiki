@@ -18,7 +18,7 @@ These are all the non-3D printed parts that need to be sourced:
 * Some normal adhesive backed vinyl, like what is normally used with a vinyl cutter. A single 12"x12" sheet should be sufficient.
 * Some 2" clear packing tape, to be used as transfer tape. Some HP-260 tape worked well for me -
 [amazon](https://www.amazon.com/Duck-HP260-Performance-Packaging-Clear/dp/B014APO768)
-* Some superglue or other adhesive of your choice, for gluing magnets in place.
+* Some superglue or other adhesive of your choice, for gluing magnets in place. [amazon](https://www.amazon.com/gp/product/B00C32ME6G)
 
 #### Cables
 
