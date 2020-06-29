@@ -3,7 +3,8 @@
 
 These are all the non-3D printed parts that need to be sourced:
 
-* 100x 1/16" N42 cube magnets - [kjmagnetics](https://www.kjmagnetics.com/proddetail.asp?prod=B111)
+* 92x 1/16" N42 cube magnets - [kjmagnetics](https://www.kjmagnetics.com/proddetail.asp?prod=B111)
+* 8x 1x1x1mm n50 cube magnets - [supermagnetman](https://supermagnetman.com/products/cube-magnet-1?variant=11410227139)
 * 88x 1/8" x 1/8" x 1/16" N48 magnets - [totalelement](https://totalelement.com/products/1-8-x-1-8-x-1-16-inch-neodymium-rare-earth-block-magnets-n48-250-pack)
 * 50x "IR928-6C-F" IR LEDs - [digikey](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/IR928-6C-F/1080-1091-ND/2675582)
 * 50x "PT908-7B-F" IR phototransistor - [digikey](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/PT908-7B-F/1080-1163-ND/2675654)
@@ -13,7 +14,8 @@ These are all the non-3D printed parts that need to be sourced:
 * (optional) 2x 20-pin IC socket for sink driver - [digikey](https://www.digikey.com/product-detail/en/on-shore-technology-inc/ED20DT/ED3054-5-ND/4147598) 
 * 22x 7-pin JST ZH male connector - [digikey](https://www.digikey.com/product-detail/en/jst-sales-america-inc/B7B-ZR(LF)(SN)/455-1662-ND/926569)
 * 12x 2k 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT2K00/RMCF1206JT2K00CT-ND/1942790)
-* 50x 150ohm 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT150R/RMCF1206JT150RCT-ND/1942769)
+* 48x 150ohm 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT150R/RMCF1206JT150RCT-ND/1942769)
+* 2x 100ohm 1206 SMD resistor - [digikey](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/RMCF1206JT100R/RMCF1206JT100RCT-ND/1942767)
 * A couple of feet of 2" adhesive backed copper tape - [amazon](https://www.amazon.com/gp/product/B07D57JRP8)
 * Some normal adhesive backed vinyl, like what is normally used with a vinyl cutter. A single 12"x12" sheet should be sufficient.
 * Some 2" clear packing tape, to be used as transfer tape. Some HP-260 tape worked well for me -
