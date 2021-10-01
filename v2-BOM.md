@@ -3,7 +3,7 @@
 
 This is a premilinary BOM for the v2 lalboard. This is a "minimal" bom required for a single finished lalboard -- including 1 adjustable base and 1 static base. You'll likely want to get more than the listed quantity of various components (magnets, especially), to allow for test prints, etc.
 
-You may also want to get a selection 0805 resistors, if you need to adjust the output and sensitivity of the IR LEDs, IR phototransistors and opamps.
+You may also want to get a wider selection of 0805 resistors, to allow for adjusting the output and sensitivity of the IR LEDs, IR phototransistors and opamps, etc.
 
 
 ## Magnets
