@@ -12,7 +12,10 @@ You may also want to get a wider selection of 0805 resistors, to allow for adjus
 * 8x 1x1x1mm n50 cube magnets - [supermagnetman](https://supermagnetman.com/products/cube-magnet-1?variant=11410227139) OR 1x1mm n50 cylindrical magnets [ebay](https://www.ebay.com/itm/303663433949)
 * 30x 5mm n35+ sphere magnets - [totalelement](https://totalelement.com/collections/sphere-magnets/products/5mm-neodymium-rare-earth-sphere-magnets-n35-216-pack)
 * 186x 1/8" x 1/8" x 1/16" N48 magnets - [totalelement](https://totalelement.com/products/1-8-x-1-8-x-1-16-inch-neodymium-rare-earth-block-magnets-n48-250-pack)
-* 50x "IR908-7C-F" IR LEDs - [digikey](https://www.digikey.com/en/products/detail/everlight-electronics-co-ltd/IR908-7C-F/2675580)
+
+## LEDs/Phototransistors
+
+* 50x "IR908-7C-F" IR LEDs - [digikey](https://www.digikey.com/en/products/detail/everlight-electronics-co-ltd/IR908-7C-F/2675580) [lcsc](https://lcsc.com/product-detail/Infrared-IR-LEDs_Everlight-Elec-IR908-7C-F_C142279.html)
 * 50x "PT908-7B-F" IR phototransistor - [digikey](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/PT908-7B-F/1080-1163-ND/2675654)
 
 * Some superglue or other adhesive of your choice, for gluing magnets in place - [amazon](https://www.amazon.com/gp/product/B00C32ME6G)
@@ -27,7 +30,7 @@ You may also want to get a wider selection of 0805 resistors, to allow for adjus
 ## Resistors
 
 * 2x 390k 0805 resistors - [arrow](https://www.arrow.com/en/products/rmcf0805jt390k/stackpole-electronics) [lcsc](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8F3903T5E_C17656.html)
-* 2x 100k 0805 resistors - [arrow](https://www.arrow.com/en/products/nrc10j104trf/nic-components) [lcsc](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8F1003T5E_C17407.html)
+* 2x 100k 0805 resistors - [arrow](https://www.arrow.com/en/products/nrc10j104trf/nic-components) [lcsc](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8J0104T5E_C25611.html)
 * 4x 10k 0805 resistors - [arrow](https://www.arrow.com/en/products/nrc-as10j103trf/nic-components) [lcsc](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8F1002T5E_C17414.html)
 * 8x 5.1k 0805 resistors - [arrow](https://www.arrow.com/en/products/erj-6geyj512v/panasonic) [lcsc](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8F5101T5E_C27834.html)
 * 10x 2k 0805 resistors - [arrow](https://www.arrow.com/en/products/cr0805-jw-202elf/bourns?q=CR0805-JW-202ELF) [lcsc](https://lcsc.com/product-detail/Chip-span-style-background-color-ff0-Resistor-span-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8J0202T5E_C1359.html)
@@ -46,7 +49,7 @@ You may also want to get a wider selection of 0805 resistors, to allow for adjus
 
 ## Connectors
 
-* 4x usb-c connectors - [LCSC](https://lcsc.com/product-detail/Ferrite-Beads_Sunlord-GZ2012D560TF_C1011.html)
+* 4x usb-c connectors - [LCSC](https://lcsc.com/product-detail/USB-Connectors_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.html)
 * 14x 7-pin jst-zh connectors - [digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/B7B-ZR(LF)(SN)/926569) [LCSC](https://lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-B7B-ZR-LF-SN_C157978.html)
 * 8x 7-pin jst-zh right-angle connectors - [digikey](https://www.digikey.com/en/products/detail/jst-sales-america-inc/S7B-ZR(LF)(SN)/926581) [LCSC](https://lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-B7B-ZR-SM4-TFT-LF-SN_C265294.html)
 
