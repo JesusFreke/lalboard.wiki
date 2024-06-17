@@ -1,7 +1,7 @@
 <ul>
-  <li>v2.5.0
+  <li>v2.5
     <ul>
-      <li><a href="/JesusFreke/lalboard/wiki/v2.5.0-BOM">BOM</a></li>
+      <li><a href="/JesusFreke/lalboard/wiki/v2.5-BOM">BOM</a></li>
     </ul>
   </li>
   <li>v2.0
