@@ -1,0 +1,11 @@
+- download and install fusion 360, and run it and log in, etc.
+- download and install the fscad framework, as per https://github.com/JesusFreke/fscad/wiki/Installation
+- in fusion 360, open the scripts/add-ins window, and make sure the fscad add-in is started (e.g. enable the auto-run switch)
+- download and extract the latest lalboard source dump. e.g. the zip file here: https://github.com/JesusFreke/lalboard/releases/tag/v2.5.1
+- add a new script entry for one of the parts
+  - in fusion 360, open the scripts/add-ins window (utilities->add-ins)
+  - press the '+' button near the top to add a new script
+  - select "script or add-in from device"
+  - navigate to and select one of the part folders in the lalboard source e.g. <lalboard>/parts/cluster
+- in the scripts/add-ins window, find the new entry for the part, and click on the run button
+- part magically appears ;)
